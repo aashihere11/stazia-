@@ -1,0 +1,124 @@
+<% layout('/layouts/boilerplate') -%>
+<style>
+  #filters{
+    display:flex;
+    flex: wrap;
+    align-items: center;
+  }
+  .filters{
+    text-align: center;
+    margin-right: 5rem;
+    margin-top: 2rem;
+    opacity: 0.5;
+    color: black;
+
+  }
+  .filters:hover{
+    opacity: 1;
+   
+  }
+  .tax-info{
+    display: none;
+  }
+  .form-switch{
+border: 1px solid #000000!important;
+height: 2.2rem;
+width: 16rem;
+border-radius: 0.7rem;
+
+margin-left: 1.3rem;
+
+
+  }
+</style>
+
+  <div id="filters">
+    <div class="filters">
+<a href="/listings?category=Trending" class="custom-link">    
+
+      <div><i class="fa-solid fa-fire"></i></div>
+      <p>Trending</p>
+   </a>
+    </div>
+    <div class="filters">
+      <a href="/listings?category=Rooms" class="custom-link">
+      <div><i class="fa-solid fa-bed"></i></div>
+      <p>Rooms</p>
+      </a>
+    </div>
+  
+   <div class="filters">
+    <a href="/listings?category=Mountain" class="custom-link">
+      <div><i class="fa-solid fa-mountain-city"></i></div>
+      <p>Mountain</p>
+      </a>
+    </div>
+
+     <div class="filters">
+      <a href="/listings?category=Beaches" class="custom-link">
+      <div><i class="fa-solid fa-umbrella-beach"></i></div>
+      <p>Beaches</p>
+      </a>
+    </div>
+
+     <div class="filters">
+      <a href="/listings?category=Villa" class="custom-link">
+      <div><i class="fa-brands fa-fort-awesome-alt"></i></div>
+      <p>Villa</p>
+      </a>
+    </div>
+
+    <div class="filters">
+      <a href="/listings?category=Farm" class="custom-link">
+      <div><i class="fa-solid fa-tractor"></i></div>
+      <p>Farm</p>
+      </a>
+    </div>
+
+    <div class="filters">
+      <a href="/listings?category=River side" class="custom-link">
+      <div><i class="fa-solid fa-house-flood-water"></i></div>
+      <p>River side</p>
+      </a>
+    </div>
+
+<div class="form-check-reverse form-switch">
+  <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+  <label class="form-check-label" for="switchCheckDefault">Display total after taxes</label>
+</div>
+
+
+  </div>
+    <!-- <form method= "get" action="/listings/new"><button>create new post</button></form> -->
+     <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 mt-3"><%for(let listing of allListings){%>
+      <a class="listing-link" href="/listings/<%=listing._id%>">
+     <div class="card col listing-card" >
+  <img 
+  src="<%=listing.image.url%>" 
+  class="card-img-top" 
+  alt="listing_image" 
+  style ="height:20rem"/>
+   <div class="card-img-overlay"></div>
+  <div class="card-body">
+    <p class="card-text"><b><%= listing.title%></b> <br>
+      <%= listing.price%> <i class="tax-info">&nbsp;&nbsp; +18% GST</i>
+  </div></p>
+</div>
+</a>
+<%}%> 
+</div>
+     <script>
+       let taxswitch = document.getElementById("switchCheckDefault");
+       taxswitch.addEventListener("click", ()=>{
+        let taxinfo = document.getElementsByClassName("tax-info");
+        for(info of taxinfo){
+          if(info.style.display != "inline"){
+          info.style.display = "inline";
+        }
+          else{info.style.display = "none"}
+         }
+         })
+
+     </script>
+
+

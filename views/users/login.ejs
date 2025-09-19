@@ -1,0 +1,51 @@
+<% layout("layouts/boilerplate") %>
+<style>
+    .login-div{
+        height: 25rem;
+        width: 25rem;
+      
+        
+    }
+    .inputs{
+        height: 2rem;
+        width:20rem;
+       
+        
+        
+    }
+    
+</style>
+
+<div class="row  mb-8 login">
+
+    <div class="col-6 offset-3 mb-5 mt-2 login-div">
+        <h1>login to your account</h1>
+<form action="/login" method="post"  novalidate class="needs-validation">
+    <div class="mb-3"> 
+        <label for="username" 
+        class="form-label"><b> username </b><i class="fa-solid fa-user"></i></label>
+
+        <input type="text"
+         name="username" 
+          class="form-control inputs" 
+           required>
+           <div class="invalid-feedback"> enter username</div>
+         
+        </div>
+
+        <div class="mb-3"> 
+        <label for="password" 
+        class="form-label "><b>password </b><i class="fa-solid fa-lock"></i></label>
+
+        <input type="password"
+         name="password" 
+          class="form-control inputs" 
+           required>
+           <div class="invalid-feedback"> enter password</div>
+         
+        </div>
+        <button class="btn btn-dark login-btn">login </button>
+</form>
+
+    </div>
+</div>

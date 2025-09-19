@@ -1,0 +1,155 @@
+body{
+     font-family: "Epunda Slab", serif!important;
+     display: flex;
+     flex-direction: column;
+     min-width: 100vh;
+     background-color:#F2EFE7 !important; 
+
+}
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+
+.nav-link{
+    color: #222222 !important;
+}
+
+.f-info{
+    text-align: center;
+    display: flex;
+    height: 8rem;
+    background-color: #c5c3c3fd;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+.ft-infosocials, .ft-info-links, .f-info-brand{
+    width: 100%;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.ft-infosocials i {
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
+.ft-info-links{
+    text-decoration: none;
+    color: #222222;
+   
+}
+.ft-info-links a:hover {
+    text-decoration: underline;
+}
+/* card */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+    
+
+}
+.card-img-top {
+    border-radius: 1rem;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0 !important; 
+    
+}
+
+
+.listing-card:hover {
+    transition: transform 0.5s ease-in-out, box-shadow 0.3s ease-in-out;
+  cursor: pointer;
+  transform: scale(1.05) translateY(-5px)!important; 
+  box-shadow: 0 10px 25px #29A19C!important;
+}
+.card-text{
+     font-family: "Epunda Slab", serif
+    
+}
+.listing-link{
+    text-decoration: none;
+}
+
+.card-img-overlay {
+    opacity: 0;
+
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+
+}
+.add-btn {
+    background-color: #29A19C !important;
+    border: none !important;
+}
+.edit-btn{
+   
+background-color: #29A19C !important;
+    border: none !important;
+}
+.show-img{
+    height: 30vh;
+}
+.btns{
+    display: flex;
+}
+.dlt:hover{
+    background-color: #29A19C!important;
+}
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+    
+}
+.review-btn{
+    color: white;
+    background-color: #29A19C
+    /* border: 1px solid black; */
+}
+
+.fa-regular {
+    color: #29A19C
+}
+
+
+ /* #map {
+      height: 400px;
+      width: 100%;
+    }
+  */
+  .navbar-brand img {
+   margin-top: 0.1rem;
+   margin-left: 0;
+   margin-bottom: 0.1rem;
+    width: 12rem;   /* desired width */
+    height: 70px;   /* maintain aspect ratio */
+}
+.form-check-input{
+   /* margin-right: 0.2rem !important; */
+     border: 2px solid #31326F!important;
+}
+.form-check-input::before {
+  background-color: rgb(255, 255, 255) !important;}
+
+  .form-check-input:checked  {
+  background-color:#29A19C  !important;
+
+}
+.custom-link{
+    color: #29A19C;
+}
+.listing-card{
+    background-color: #F2EFE7!important;
+}
